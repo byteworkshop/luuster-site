@@ -1,0 +1,49 @@
+---
+interface Props {
+  compact?: boolean;
+}
+const { compact = false } = Astro.props;
+---
+
+<div class:list={["app-window", compact && "app-window--compact"]} aria-label="Illustrative Luuster interface mockup">
+  <div class="window-bar">
+    <div class="traffic"><span></span><span></span><span></span></div>
+    <div class="window-title">Luuster</div>
+    <div class="window-status"><i></i> Living room</div>
+  </div>
+  <div class="app-body">
+    <aside class="app-sidebar">
+      <div class="sidebar-brand"><span class="mini-mark">∿</span><b>luuster</b></div>
+      <nav>
+        <span class="active">⌂ <em>Home</em></span>
+        <span>◫ <em>Library</em></span>
+        <span>⌁ <em>Browse</em></span>
+        <span>⌕ <em>Search</em></span>
+      </nav>
+      <div class="sidebar-player"><small>PLAYING ON</small><strong>Living room</strong><span>Group · 2 players</span></div>
+    </aside>
+    <main class="app-content">
+      <div class="content-heading"><div><small>GOOD EVENING</small><h3>Listen again</h3></div><button>•••</button></div>
+      <div class="album-row">
+        <div class="album album-a"><span>Night<br/>Signals</span></div>
+        <div class="album album-b"><span>Soft<br/>Focus</span></div>
+        <div class="album album-c"><span>Blue<br/>Hour</span></div>
+        <div class="album album-d"><span>Golden<br/>Rooms</span></div>
+      </div>
+      <div class="recent-title"><h4>Recently added</h4><span>View all</span></div>
+      <div class="track-list">
+        <div><i class="cover cover-a"></i><b>Slow Motion</b><span>June Atlas</span><time>4:12</time></div>
+        <div><i class="cover cover-b"></i><b>Neighbourhood Lights</b><span>Morrow</span><time>3:46</time></div>
+        <div><i class="cover cover-c"></i><b>Open Window</b><span>Hinterland</span><time>5:03</time></div>
+      </div>
+    </main>
+  </div>
+  <div class="now-playing">
+    <i class="cover cover-a"></i>
+    <div class="song"><b>Slow Motion</b><span>June Atlas</span></div>
+    <div class="transport"><span>↶</span><button>▶</button><span>↷</span></div>
+    <div class="timeline"><i></i></div>
+    <div class="volume">◖ ━━━</div>
+  </div>
+  <div class="mockup-note">Interface concept — replace with current app screenshot</div>
+</div>

@@ -1,0 +1,41 @@
+---
+title: Luuster documentation
+description: Start here to understand, install, and test the early Luuster Music Assistant client.
+template: splash
+hero:
+  tagline: A living guide for an early-stage, multiplatform Music Assistant client.
+  actions:
+    - text: What is Luuster?
+      link: ./getting-started/what-is-luuster/
+      icon: right-arrow
+      variant: primary
+    - text: Install and connect
+      link: ./getting-started/install-and-connect/
+      icon: rocket
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Start with the current reality
+
+Luuster is being prepared for its first public source release. These docs intentionally distinguish features that have been demonstrated from features that are still architectural direction or active development.
+
+<CardGrid>
+  <Card title="Understand the project" icon="information">
+    Learn what Luuster is, how it relates to Music Assistant, and what the current public-preview status means.
+  </Card>
+  <Card title="Connect a server" icon="seti:config">
+    Follow the starter connection flow and learn which information you need from your Music Assistant installation.
+  </Card>
+  <Card title="Control playback" icon="play">
+    Understand active players, remote playback controls, queues, and the planned local-player path.
+  </Card>
+  <Card title="Find help" icon="question">
+    Work through connection and state issues, then prepare a useful report when something remains broken.
+  </Card>
+</CardGrid>
+
+:::caution[Preview documentation]
+The app, repository URLs, download channels, screenshots, and exact settings may change before the first public release. Treat this site as a useful starting structure rather than a finished support contract.
+:::

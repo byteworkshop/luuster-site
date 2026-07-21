@@ -1,0 +1,46 @@
+:root {
+  --sl-font: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --sl-font-system-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --sl-color-accent-low: #283219;
+  --sl-color-accent: #b9e64e;
+  --sl-color-accent-high: #eaffae;
+  --sl-color-white: #f8f4fa;
+  --sl-color-gray-1: #e9e3eb;
+  --sl-color-gray-2: #c5bdc9;
+  --sl-color-gray-3: #9a929f;
+  --sl-color-gray-4: #625b68;
+  --sl-color-gray-5: #3d3742;
+  --sl-color-gray-6: #27222c;
+  --sl-color-black: #131116;
+  --sl-color-bg: #131116;
+  --sl-color-bg-nav: rgba(19, 17, 22, .92);
+  --sl-color-bg-sidebar: #17141b;
+  --sl-content-width: 52rem;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #e8f7b5;
+  --sl-color-accent: #587600;
+  --sl-color-accent-high: #2b3b00;
+  --sl-color-white: #17141b;
+  --sl-color-gray-1: #2b2630;
+  --sl-color-gray-2: #4a434f;
+  --sl-color-gray-3: #69616f;
+  --sl-color-gray-4: #9d95a2;
+  --sl-color-gray-5: #d5cfd8;
+  --sl-color-gray-6: #eee9f0;
+  --sl-color-gray-7: #f8f5f9;
+  --sl-color-black: #ffffff;
+  --sl-color-bg: #fbf9fc;
+  --sl-color-bg-nav: rgba(251, 249, 252, .94);
+  --sl-color-bg-sidebar: #f4f0f5;
+}
+
+.site-title { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 800; letter-spacing: -.04em; }
+h1, h2, h3 { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; letter-spacing: -.035em; }
+header.header { backdrop-filter: blur(18px); border-bottom-color: color-mix(in srgb, var(--sl-color-gray-5), transparent 45%); }
+.sidebar-pane { border-inline-end-color: color-mix(in srgb, var(--sl-color-gray-5), transparent 45%); }
+.content-panel { border-top-color: color-mix(in srgb, var(--sl-color-gray-5), transparent 45%); }
+.sl-markdown-content a:not(:where(.not-content *)) { text-underline-offset: .18em; }
+.sl-markdown-content code:not(:where(.not-content *)) { border-radius: .35rem; }
+.hero .actions a.primary { color: #17141b; font-weight: 700; }

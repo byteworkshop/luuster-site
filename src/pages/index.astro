@@ -1,0 +1,154 @@
+---
+import LandingLayout from '../layouts/LandingLayout.astro';
+import AppMockup from '../components/AppMockup.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const href = (path: string) => `${base}${path}`;
+---
+
+<LandingLayout
+  title="Luuster — A focused client for Music Assistant"
+  description="Luuster is an early-stage, multiplatform Music Assistant client for browsing, playback control, queues, and local listening."
+>
+  <header class="site-header">
+    <a class="brand" href={href('/')} aria-label="Luuster home">
+      <img src={href('/brand/luuster-mark.svg')} alt="" />
+      <span>luuster</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#platforms">Platforms</a>
+      <a href="#status">Status</a>
+      <a href={href('/docs/')}>Docs</a>
+    </nav>
+    <a class="header-github" href="https://github.com/byteworkshop/luuster">GitHub <span>↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> Early development preview</div>
+        <h1>Your Music Assistant.<br/><em>Right where you are.</em></h1>
+        <p>
+          Luuster is a focused, multiplatform client for Music Assistant—designed to make your library,
+          players, and queues feel at home on desktop and mobile.
+        </p>
+        <div class="hero-actions">
+          <a class="button button--primary" href={href('/docs/getting-started/what-is-luuster/')}>Explore the docs <span>→</span></a>
+          <a class="button button--secondary" href="https://github.com/byteworkshop/luuster">View source <span>↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <span><i>✓</i> Music Assistant connected</span>
+          <span><i>✓</i> Desktop + mobile architecture</span>
+          <span><i>○</i> Public release in progress</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="ambient ambient-one"></div>
+        <div class="ambient ambient-two"></div>
+        <AppMockup />
+      </div>
+    </section>
+
+    <section class="statement section-shell">
+      <p class="section-kicker">ONE LIBRARY, MANY ROOMS</p>
+      <h2>Control the music around you without living in a browser tab.</h2>
+      <p class="statement-copy">
+        Luuster aims to pair Music Assistant’s broad server and provider support with a responsive app
+        experience built for the screen in front of you.
+      </p>
+    </section>
+
+    <section id="features" class="features section-shell">
+      <article class="feature feature--wide feature--lime">
+        <div class="feature-icon">⌁</div>
+        <div><span>01</span><h3>Browse without friction</h3><p>Move through artists, albums, tracks, playlists, radio, podcasts, and audiobooks from one library.</p></div>
+        <div class="feature-art library-art"><i></i><i></i><i></i><i></i></div>
+      </article>
+      <article class="feature feature--dark">
+        <div class="feature-icon">◉</div>
+        <div><span>02</span><h3>Players in context</h3><p>Choose a room, control playback, inspect its queue, and keep the active player visible.</p></div>
+        <div class="room-pill"><i></i><b>Kitchen + Living room</b><small>2 players · Playing</small></div>
+      </article>
+      <article class="feature feature--dark">
+        <div class="feature-icon">≡</div>
+        <div><span>03</span><h3>A queue you can shape</h3><p>Review what is next and build toward queue reordering, transfer, repeat, and shuffle workflows.</p></div>
+        <div class="queue-art"><i></i><i></i><i></i></div>
+      </article>
+      <article class="feature feature--wide feature--blue">
+        <div class="feature-icon">▣</div>
+        <div><span>04</span><h3>Made to adapt</h3><p>A shared Flutter architecture lets Luuster use the same product model while adapting navigation and presentation across platforms.</p></div>
+        <div class="device-art"><div class="monitor"></div><div class="phone"></div></div>
+      </article>
+    </section>
+
+    <section class="screens section-shell" aria-labelledby="screens-heading">
+      <div class="section-heading">
+        <div><p class="section-kicker">PRODUCT PREVIEW</p><h2 id="screens-heading">A place for real screenshots as Luuster stabilizes.</h2></div>
+        <p>The starter uses interface mockups so the site is useful now without presenting unfinished visuals as final product screenshots.</p>
+      </div>
+      <div class="screen-grid">
+        <div class="screen-card screen-card--desktop"><AppMockup compact={true} /><span>Desktop home concept</span></div>
+        <div class="screen-card phone-shot">
+          <div class="phone-frame">
+            <div class="phone-top"></div>
+            <small>NOW PLAYING</small>
+            <div class="phone-cover"></div>
+            <h4>Slow Motion</h4><p>June Atlas</p>
+            <div class="phone-progress"><i></i></div>
+            <div class="phone-controls"><span>↶</span><b>▶</b><span>↷</span></div>
+            <div class="phone-destination">⌁ Living room</div>
+          </div>
+          <span>Mobile player concept</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="platforms" class="platforms section-shell">
+      <div>
+        <p class="section-kicker">PLATFORM DIRECTION</p>
+        <h2>One project, shaped for each platform.</h2>
+        <p>Luuster is being structured for desktop and mobile rather than stretching a single layout across every screen.</p>
+      </div>
+      <div class="platform-list">
+        <div><span>⊞</span><b>Windows</b><small>Current development target</small></div>
+        <div><span>⌘</span><b>macOS</b><small>Planned desktop target</small></div>
+        <div><span>◒</span><b>Linux</b><small>Planned desktop target</small></div>
+        <div><span>◫</span><b>Android</b><small>Planned mobile target</small></div>
+        <div><span>◉</span><b>iOS</b><small>Planned mobile target</small></div>
+      </div>
+    </section>
+
+    <section id="status" class="status section-shell">
+      <div class="status-card">
+        <p class="section-kicker">PROJECT STATUS</p>
+        <h2>Public foundation first.</h2>
+        <p>
+          Luuster is still being renamed, reorganized, and prepared for its first public GitHub snapshot.
+          The website therefore separates verified behavior, active work, and longer-term direction.
+        </p>
+        <div class="status-columns">
+          <div><span class="dot dot--done"></span><b>Working foundation</b><small>Server connection, persisted authentication, library-fed home, remote play/pause, queue viewing.</small></div>
+          <div><span class="dot dot--active"></span><b>Active work</b><small>Adaptive UI, route ownership, resilient state handling, packaging, and public repository cleanup.</small></div>
+          <div><span class="dot"></span><b>Direction</b><small>Local playback, broader platform support, richer audiobook flows, and Sendspin integration.</small></div>
+        </div>
+        <a href={href('/docs/about/project-status/')}>Read the living status page <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="docs-cta section-shell">
+      <div>
+        <p class="section-kicker">DOCUMENTATION</p>
+        <h2>Start small. Keep the knowledge close to the product.</h2>
+        <p>The included Starlight documentation covers onboarding, core concepts, known limitations, troubleshooting, and how to maintain this website.</p>
+      </div>
+      <a class="button button--primary" href={href('/docs/')}>Open documentation <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <div class="footer-brand"><img src={href('/brand/luuster-mark.svg')} alt="" /><div><b>luuster</b><small>A Byteworkshop project</small></div></div>
+    <p>Luuster is an independent client project and is not affiliated with or endorsed by Music Assistant.</p>
+    <div><a href={href('/docs/')}>Docs</a><a href="https://github.com/byteworkshop/luuster">GitHub</a><a href="https://github.com/byteworkshop">Byteworkshop</a></div>
+  </footer>
+</LandingLayout>
