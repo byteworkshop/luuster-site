@@ -22,8 +22,7 @@ jobs:
     timeout-minutes: 15
 
     env:
-      SITE_URL: https://byteworkshop.github.io
-      BASE_PATH: /luuster-site
+      SITE_URL: https://luuster.app
 
       # Avoid npm appearing to hang for many minutes on network failures.
       NPM_CONFIG_FETCH_RETRIES: "2"
